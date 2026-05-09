@@ -1,14 +1,25 @@
 ### nao
 
-Self-taught engineer shipping small, opinionated tools in public.
-Currently focused on taking AI out of the chat window and into the developer's workflow.
+Self-taught engineer building small, opinionated AI tools in public.
+
+Current focus: moving useful context out of chat windows and into developer workflows: project memory, prompt comparison, browser extensions, and tiny utilities that are fast enough to ship.
 
 ---
 
-**Currently building**
+**Featured work**
 
-- **[lore-app](https://github.com/nao-lore/lore-app)** &nbsp;—&nbsp; Turn AI conversations into structured project context: decisions, TODOs, blockers, resume checklists. Chrome extension + PWA. Works with Claude, ChatGPT, and Gemini. &nbsp;·&nbsp; [loresync.dev](https://loresync.dev)
-- **[prompt-diff](https://github.com/nao-lore/prompt-diff)** &nbsp;—&nbsp; Send the same prompt to Claude, GPT, and Gemini in parallel. Three streaming columns, real latency / token / cost numbers, one share URL.
+- **[lore-app](https://github.com/nao-lore/lore-app)** — Turns AI conversations into structured project context: decisions, TODOs, blockers, and resume checklists. Chrome extension + PWA. [loresync.dev](https://loresync.dev)
+- **[prompt-diff](https://github.com/nao-lore/prompt-diff)** — Sends one prompt to Claude, GPT, and Gemini in parallel, then compares output, latency, tokens, and cost in a streaming three-column UI.
+- **[tweetshot](https://github.com/nao-lore/tweetshot)** — Turns X/Twitter, Bluesky, and TikTok posts into shareable images with threads, device mockups, AI translation, and a Chrome extension.
+- **[ai-tools](https://github.com/nao-lore/ai-tools)** — CLI and Chrome-extension tools for AI-assisted information intake: X/Twitter extraction, YouTube summarization, and multi-tweet capture.
+- **[cc-factory](https://github.com/nao-lore/cc-factory)** — Claude Code plugin for solo builders: ship micro-products, improve SEO, and scale what proves useful.
+
+**What I tend to ship**
+
+- AI workflow tools that turn messy inputs into reusable context.
+- TypeScript/Next.js products with real deploys, not just demos.
+- Small browser-first utilities with clear single-purpose UX.
+- Chrome extensions, CLIs, and serverless glue when they make the workflow faster.
 
 **Stack I reach for**
 
@@ -21,4 +32,4 @@ TypeScript (strict) · Next.js App Router · React · Tailwind · Supabase · Ve
 - Server-first rendering; client components only where they earn their weight.
 - Small PRs, conventional commits, ADRs for anything I'll forget in six months.
 
-**Reach me** &nbsp;·&nbsp; GitHub issues on any of the repos above.
+**Reach me** · GitHub issues on any featured repo.
